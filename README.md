@@ -16,7 +16,7 @@ Repositório com as atividades da disciplina de Cálculo Numérico, feitas em Py
 | 6 | Eliminação de Gauss | Animação 3D da eliminação de Gauss | [`Eliminação_de_Gauss.ipynb`](Elimina%C3%A7%C3%A3o_de_Gauss.ipynb) |
 | 7 | Gauss-Seidel | Método iterativo para sistemas lineares | [`atv_gauss_seidel.ipynb`](atv_gauss_seidel.ipynb) |
 
-Material de apoio: [`Python - Manual Breve.pdf`](Python%20-%20Manual%20Breve.pdf) e [`Minha Literatura Matemática`](Minha%20Literatura%20Matem%C3%A1tica).
+Outros: [`Python - Manual Breve.pdf`](Python%20-%20Manual%20Breve.pdf) e [`Minha Literatura Matemática`](Minha%20Literatura%20Matem%C3%A1tica).
 
 ---
 

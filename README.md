@@ -1,6 +1,6 @@
 ## Cálculo Numérico
 
-Repositório com as atividades da disciplina de **Cálculo Numérico**, feitas em **Python** em notebooks do Google Colab.
+Repositório com as atividades da disciplina de Cálculo Numérico, feitas em Python em notebooks do Google Colab.
 
 **Autor:** Letícia Yumi Matsune 
 
@@ -165,14 +165,8 @@ com chute inicial `(0, 0, 0)`, tolerância 10⁻⁵ e critério de parada pela n
 
 ---
 
-## Material de apoio
+## Outros
 
 - **`Python - Manual Breve.pdf`**: resumo dos comandos básicos de Python (entrada e saída, conversão de tipos, funções como `sum`, `max`, `round`, condicionais, laços, funções e operadores).
 - **`Minha Literatura Matemática`**: texto sobre o livro *A Culpa é das Estrelas* (John Green), que usa o **Paradoxo de Zenão** (Aquiles e a tartaruga) e os **infinitos de Cantor**. Explica que uma soma infinita pode ser finita, como `1/2 + 1/4 + 1/8 + … = 1`, e que há infinitos de tamanhos diferentes.
 
-## Como executar
-
-1. Abra o notebook desejado pelo botão "Abrir no Colab".
-2. Execute as células em ordem (*Ambiente de execução → Executar tudo*).
-
-Bibliotecas usadas: `numpy`, `pandas`, `matplotlib`, `scipy` e `imageio` (para gerar GIFs). Todas já vêm instaladas no Colab.
